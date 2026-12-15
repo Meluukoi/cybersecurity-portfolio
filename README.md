@@ -18,6 +18,7 @@ This portfolio showcases practical security operations projects focused on monit
 - Threat Hunting
 - Detection Engineering
 - Active Directory Security
+- PKI & Certificate Management
 - Azure Entra ID Security
 - Splunk Enterprise & Splunk SPL
 - Windows Event Logging
@@ -173,6 +174,32 @@ https://github.com/Meluukoi/soc-analyst-home-lab
 
 ---
 
+## PKI Certificate Management Lab
+
+Hands-on certificate lifecycle management in an Active Directory environment, including certificate enrollment, trust validation, revocation, renewal, and HTTPS configuration.
+
+### Technologies
+
+- Active Directory Certificate Services (AD CS)
+- Windows Server
+- Internet Information Services (IIS)
+- OpenSSL
+- X.509 Certificates
+
+### Skills Demonstrated
+
+- Public Key Infrastructure (PKI)
+- Certificate Enrollment & Renewal
+- Certificate Trust Chain Validation
+- Certificate Revocation
+- Certificate Template Management
+- HTTPS Configuration
+
+**Repository:**
+https://github.com/Meluukoi/pki-certificate-management-lab
+
+---
+
 # Certifications
 
 - CompTIA Security+ (SY0-701)
@@ -194,10 +221,6 @@ https://github.com/Meluukoi/soc-analyst-home-lab
 
 # Contact
 
-## LinkedIn
-
-[removed LinkedIn URL]
-
 ## GitHub
 
 https://github.com/Meluukoi
@@ -209,4 +232,3 @@ San Diego, California
 ## Work Authorization
 
 U.S. Citizen
-
